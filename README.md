@@ -1,5 +1,7 @@
 # ServiceFoundry
 
+**Live site:** [https://gerardrecinto.github.io/servicefoundry/](https://gerardrecinto.github.io/servicefoundry/)
+
 Design production-ready services from messy product requirements.
 
 ServiceFoundry is a practical design workbench for turning ambiguous product requirements into production-ready service designs. It's built for engineers who want to practice real-world backend design: domain modeling, APIs, object responsibilities, data consistency, edge cases, testing, and operational readiness.
